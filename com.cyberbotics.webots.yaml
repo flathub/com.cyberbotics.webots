@@ -111,8 +111,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/cyberbotics/webots.git
-        tag: R2025a
-        commit: c6793d8f7230a311c4bc2a3101d9f1a8bc0aa01b
+        tag: R2027a
+        commit: e7ce8f436f22051d38402521c4f20f748639dcba
         x-checker-data:
           type: json
           url: https://api.github.com/repos/cyberbotics/webots/releases/latest
